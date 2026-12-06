@@ -12,7 +12,7 @@ This is a **fork** of Shizuku. If you are looking for the official Shizuku devel
   - ~~Randomize `/data/local/tmp/shizuku` directory name~~
   - ~~Automatically delete `/data/local/tmp/shizuku_starter` files~~
   - Enhancing Binder communication and lifecycle management.
-  - Adapted build toolchain to SDK 37 (Android 16/17) and Kotlin 2.4.20.
+  - Adapted build toolchain to SDK 37 (Android 16/17) and Kotlin 2.5.0.
   - **Android 17 QPR & 15+ Compatibility**: Fixed `SecurityException` crashes caused by `MANAGE_DEBUGGING` permission checks when toggling wireless debugging; added safe permission fallback.
   - **Decoupled Permission Management**: Resolved permission issues on modern OEM systems (such as ColorOS 17 / HyperOS) where Developer Options removed permission monitoring toggles; core app management and terminal access remain fully functional without system-level ADB runtime permission grants.
   - **Direct Settings Navigation**: Tiered navigation to Wireless Debugging settings (AOSP QS tile shortcut, MIUI/HyperOS highlight, and general Developer Options fallback).

@@ -13,7 +13,7 @@
   - ~~随机化 `/data/local/tmp/shizuku` 目录名称~~
   - ~~自动删除 `/data/local/tmp/shizuku_starter` 文件~~
   - 强化 Binder 通讯与使用者服务生命周期管理
-  - 全面适配 Android 16/17 (SDK 37)，升级编译工具链至 Kotlin 2.4.20
+  - 全面适配 Android 16/17 (SDK 37)，升级编译工具链至 Kotlin 2.5.0
   - **Android 17 QPR & 15+ 兼容性修复**：修复因 `MANAGE_DEBUGGING` 权限检查导致的 `SecurityException` 崩溃，提供安全降级与异常保护。
   - **授权管理解耦与容错优化**：针对 ColorOS 17 等新版系统删除“禁止权限监控”开关的问题，解耦 Shizuku 核心授权与 Android 系统的 ADB 运行时权限限制；应用授权管理与终端功能完全正常运作，并增强服务端容错处理。
   - **精准直达无线调试设置**：实现多层级跳转机制（AOSP 快捷图块意图直达、MIUI/HyperOS 高亮定位、开发者选项回退及未开启防呆提示）。
